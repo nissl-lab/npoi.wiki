@@ -9,7 +9,7 @@ Time Zone: GMT+8
 --------------------------------------------------------------------------------
 ## NPOI 1.2.1
 --------------------------------------------------------------------------------
-### H��seyin T��fekcilerli - developer
+### Huseyin Tufekcilerli - developer
 --------------------
 From: Istanbul, Turkey
 Participated since Nov, 2008
