@@ -96,11 +96,12 @@ Time Zone: GMT
 
 Main contribution: CopyTo, CopySheet functions in HSSFSheet
 
-## NPOI 2.1
-### Tony Qu - main contributor
+## NPOI 2.1 - NPOI 2.3
+### Tony Qu - developer
+main contributor
 
-### Antony - fix some poi bugs
+### Antony - developer
+fix some poi bugs
 
 ### Phil Rykoff - developer
-------------------------------
 Main contribution: XSSF bug fixing and feature implement
