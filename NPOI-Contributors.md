@@ -105,3 +105,5 @@ fix some poi bugs
 
 ### Phil Rykoff - developer
 Main contribution: XSSF bug fixing and feature implement
+
+Rest of contributors: https://github.com/tonyqus/npoi/graphs/contributors
