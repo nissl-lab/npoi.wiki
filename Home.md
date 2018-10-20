@@ -1,4 +1,4 @@
-|Assembly名称| Module/Namespace|Description|
+|Assembly Name| Module/Namespace|Description|
 |---|---|---|
 |NPOI.DLL|NPOI.POIFS|OLE2/ActiveX document properties library|
 |NPOI.DLL|NPOI.DDF  |Microsoft Office Drawing read/write library|
