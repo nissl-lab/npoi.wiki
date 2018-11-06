@@ -24,3 +24,5 @@ OOXML | Examples about OpenXML file
 [How To Create Excel Spreadsheets Using NPOI](https://steemit.com/utopian-io/@haig/how-to-create-excel-spreadsheets-using-npoi)
 
 [NPOI 2.0 - Converting Excel XLS documents to HTML format](https://www.leniel.net/2014/04/npoi-2.0-converting-transforming-excel-xls-documents-to-html-format.html)
+
+[NPOI with Excel Table and dynamic Chart](https://www.leniel.net/2009/10/npoi-with-excel-table-and-dynamic-chart.html)
