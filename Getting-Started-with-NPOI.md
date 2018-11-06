@@ -1,0 +1,26 @@
+## Examples
+
+We have huge examples for you to learn about NPOI.
+
+Please check https://github.com/tonyqus/npoi/tree/master/examples.
+
+Folder Name | Example Description
+------------| -------------
+HSSF | Examples about Excel 97-2003 formats (*.xls)
+XSSF | Examples about Excel 2007+ formats (*.xlsx)
+XWPF | Examples about Word 2007+ formats (*.docx)
+POIFS | Examples about OLE2 Document/ActiveX document 
+OOXML | Examples about OpenXML file
+
+
+## 3rd-party Blogs
+
+[Export to Excel using NPOI - C# and WEB API](https://www.codeproject.com/Articles/1241654/Export-to-Excel-using-NPOI-Csharp-and-WEB-API)
+
+[Build beautiful XLS documents in .NET with NPOI](http://www.zachhunter.com/2010/05/getting-started-with-npoi/)
+
+[How to read Excel 2007 documents using NPOI](https://www.kunal-chowdhury.com/2017/07/npoi-excel-2007.html)
+
+[How To Create Excel Spreadsheets Using NPOI](https://steemit.com/utopian-io/@haig/how-to-create-excel-spreadsheets-using-npoi)
+
+[NPOI 2.0 - Converting Excel XLS documents to HTML format](https://www.leniel.net/2014/04/npoi-2.0-converting-transforming-excel-xls-documents-to-html-format.html)
