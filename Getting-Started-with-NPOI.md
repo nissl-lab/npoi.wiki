@@ -1,6 +1,6 @@
 ## Examples
 
-We have huge examples for you to learn about NPOI.
+We have huge examples for you to learn how to use NPOI.
 
 Please check https://github.com/tonyqus/npoi/tree/master/examples.
 
