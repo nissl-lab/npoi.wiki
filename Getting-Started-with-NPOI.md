@@ -28,4 +28,4 @@ OOXML | Examples about OpenXML file
 [NPOI with Excel Table and dynamic Chart](https://www.leniel.net/2009/10/npoi-with-excel-table-and-dynamic-chart.html)
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-39118634-1/readme)](https://github.com/tonyqus/npoi)
+[![Analytics](https://ga-beacon.appspot.com/UA-39118634-1/getting_started_with_npoi)](https://github.com/tonyqus/npoi)
