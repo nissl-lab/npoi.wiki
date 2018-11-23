@@ -13,4 +13,4 @@
 		
 
 
-[![Analytics](https://ga-beacon.appspot.com/UA-39118634-1/readme)](https://github.com/tonyqus/npoi)
+[![Analytics](https://ga-beacon.appspot.com/UA-39118634-1/wiki_home)](https://github.com/tonyqus/npoi)
