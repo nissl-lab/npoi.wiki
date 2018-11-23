@@ -107,3 +107,5 @@ fix some poi bugs
 Main contribution: XSSF bug fixing and feature implement
 
 Rest of contributors: https://github.com/tonyqus/npoi/graphs/contributors
+
+[![Analytics](https://ga-beacon.appspot.com/UA-39118634-1/contributors)](https://github.com/tonyqus/npoi)
