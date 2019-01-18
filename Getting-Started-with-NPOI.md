@@ -13,7 +13,7 @@ POIFS | Examples about OLE2 Document/ActiveX document
 OOXML | Examples about OpenXML file
 
 
-## 3rd-party Blogs
+## 3rd-party Tutorials/Blogs
 
 [Export to Excel using NPOI - C# and WEB API](https://www.codeproject.com/Articles/1241654/Export-to-Excel-using-NPOI-Csharp-and-WEB-API)
 
@@ -27,5 +27,7 @@ OOXML | Examples about OpenXML file
 
 [NPOI with Excel Table and dynamic Chart](https://www.leniel.net/2009/10/npoi-with-excel-table-and-dynamic-chart.html)
 
+
+[How to use NPOI (in Japanese)](https://sowel.co.jp/PDF_file/CS/External_Library/NPOI_HowToUse.pdf)
 
 [![Analytics](https://ga-beacon.appspot.com/UA-39118634-1/getting_started_with_npoi)](https://github.com/tonyqus/npoi)
