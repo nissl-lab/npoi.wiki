@@ -32,4 +32,19 @@ OOXML | Examples about OpenXML file
 
 [NPOI Usage Collection (in Japanese)](https://qiita.com/hukatama024e/items/37427f2578a8987645dd)
 
+
+## 3rd-party extension based on NPOI
+
+https://github.com/masonchu/NPOI.ExcelExtend
+
+https://github.com/nabehiro/TableIO
+
+https://github.com/hanzhaoxin/ExcelReport
+
+https://github.com/liyongjing/yjinglee.office
+
+https://github.com/qihangnet/NPOI.CSS
+
+
+
 [![Analytics](https://ga-beacon.appspot.com/UA-39118634-1/getting_started_with_npoi)](https://github.com/tonyqus/npoi)
