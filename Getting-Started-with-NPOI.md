@@ -1,3 +1,7 @@
+## Setup
+
+https://github.com/tonyqus/npoi/wiki/How-to-use-NPOI-on-Linux
+
 ## Examples
 
 We have huge examples for you to learn how to use NPOI.
