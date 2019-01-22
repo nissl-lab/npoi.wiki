@@ -33,7 +33,7 @@ OOXML | Examples about OpenXML file
 [NPOI Usage Collection (in Japanese)](https://qiita.com/hukatama024e/items/37427f2578a8987645dd)
 
 
-## 3rd-party extension based on NPOI
+## 3rd-party Extension based on NPOI
 
 https://github.com/masonchu/NPOI.ExcelExtend
 
