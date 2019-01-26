@@ -31,6 +31,7 @@ OOXML | Examples about OpenXML file
 
 [NPOI with Excel Table and dynamic Chart](https://www.leniel.net/2009/10/npoi-with-excel-table-and-dynamic-chart.html)
 
+[分享我基于NPOI+ExcelReport实现的导入与导出EXCEL类库：ExcelUtility](http://www.cnblogs.com/zuowj/p/5113812.html)
 
 [How to use NPOI (in Japanese)](https://sowel.co.jp/PDF_file/CS/External_Library/NPOI_HowToUse.pdf)
 
