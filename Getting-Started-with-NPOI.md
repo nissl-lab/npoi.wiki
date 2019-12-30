@@ -19,6 +19,8 @@ OOXML | Examples about OpenXML file
 
 ## 3rd-party Tutorials/Blogs
 
+[Create a Table in DOCX - C#](https://products.fileformat.com/word-processing/net/npoi)
+
 [Export to Excel using NPOI - C# and WEB API](https://www.codeproject.com/Articles/1241654/Export-to-Excel-using-NPOI-Csharp-and-WEB-API)
 
 [Build beautiful XLS documents in .NET with NPOI](http://www.zachhunter.com/2010/05/getting-started-with-npoi/)
