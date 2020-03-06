@@ -54,6 +54,4 @@ https://github.com/hanzhaoxin/ExcelReport
 
 https://github.com/liyongjing/yjinglee.office
 
-https://github.com/qihangnet/NPOI.CSS
-
 [![Analytics](https://ga-beacon.appspot.com/UA-39118634-1/getting_started_with_npoi)](https://github.com/tonyqus/npoi)
