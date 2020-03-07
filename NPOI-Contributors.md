@@ -32,7 +32,7 @@ From: Guangzhou, China
 
 Time Zone: GMT+8
 
-Main Contribution: main code,bug fixing ,Excel2Html, Word2Html
+Main Contribution: main code,bug fixing ,Excel2Html, Word2Html, POI 3.15 code synchonization
 
 ### Christian Leutloff - developer
 From: Germany
