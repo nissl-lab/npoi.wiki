@@ -110,4 +110,13 @@ Main contribution: XSSF bug fixing and feature implement
 
 Rest of contributors: https://github.com/tonyqus/npoi/graphs/contributors
 
+## NPOI 2.4.x
+### Antony - developer
+major contribution on partially migrating encryption and decryption.
+
+### Tony Qu 
+Resolve issue and some bug fixing
+
 [![Analytics](https://ga-beacon.appspot.com/UA-39118634-1/contributors)](https://github.com/tonyqus/npoi)
+
+
