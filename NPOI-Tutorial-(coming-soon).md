@@ -1,3 +1,5 @@
+NOTE: there used to be a Chinese tutorial in npoi.info. But there are too many copyright issues. Finally, I stop the website. 
+
 ## Contents
 - History of OLE2 Document and Basic knowledge of Office files
 - Basic architecture of NPOI
