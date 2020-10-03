@@ -1,4 +1,4 @@
-NOTE: there used to be a Chinese tutorial in npoi.info. But there are too many copyright issues. Finally, I stop the website. 
+NOTE: there used to be a Chinese tutorial in npoi.info. But there were too many copyright issues. The websites and bloggers directly clone the content but they are totally not authorized from me or NPOI team. Finally, I stop the website in around 2016. 
 
 ## Contents
 - History of OLE2 Document and Basic knowledge of Office files
