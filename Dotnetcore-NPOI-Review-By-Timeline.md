@@ -6,7 +6,8 @@ b. "This project is for NPOI Core. NPOI is still under at https://github.com/to
 
 **Aug, 2017**
 
-Dotnetcore.NPOI 1.0 is released on nuget. Only .NET Core supported is found in this release
+a. Dotnetcore.NPOI 1.0 is released on nuget. Only .NET Core supported is found in this release
+b. Last valid commit (I mean code change) from yang-xiaodong [Commits history](https://github.com/dotnetcore/NPOI/commits/master?after=b74fb26500c9ab6133189095917463cb9479878e+34&branch=master)
 
 **Aug, 2018**
 
@@ -15,13 +16,14 @@ The description
 
 b. The text 'This NPOI use .net standard 2.0 version. NPOI is still under at https://github.com/tonyqus/npoi' is replaced with this project is migrated from Tony Qu's NPOI in Readme.md
 
+C. All code changes are from PRs contributed by [r0bnet](https://github.com/r0bnet), [jondavidford](https://github.com/jondavidford)
+
 **Oct, 2018**
 
-Dotnetcore.NPOI 1.2.2 preview is release on nuget. 
+a. Dotnetcore.NPOI 1.2.2 preview is release on nuget. 
 
-**Dec, 2018**
+b. All code changes are from PRs contributed by [baiyunchen](https://github.com/baiyunchen), [jondavidford](https://github.com/jondavidford), [gtbuchanan](https://github.com/gtbuchanan), [tincann](https://github.com/tincann)
 
-NPOI 2.4.1 is released. NPOI officially supports .net core and .net framework.
 
 **Oct, 2019**
 
