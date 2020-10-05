@@ -15,7 +15,19 @@ The description
 
 b. The text 'This NPOI use .net standard 2.0 version. NPOI is still under at https://github.com/tonyqus/npoi' is replaced with this project is migrated from Tony Qu's NPOI in Readme.md
 
+**Oct, 2018 **
 
+Dotnetcore.NPOI 1.2.2 preview is release on nuget. 
+
+**Dec, 2018 **
+
+NPOI 2.4.1 is released. NPOI officially supports .net core and .net framework.
+
+**Oct, 2019**
+
+Dotnetcore.NPOI 1.2.2 final is release on nuget. 
+
+No updates from Dotnetcore.NPOI anymore.
 
 
 
