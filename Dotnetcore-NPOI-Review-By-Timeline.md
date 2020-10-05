@@ -1,3 +1,5 @@
+This review is totally based on [commit history](https://github.com/dotnetcore/NPOI/commits/master?after=b74fb26500c9ab6133189095917463cb9479878e+34&branch=master) and [release history](https://github.com/dotnetcore/NPOI/releases) of Dotnetcore/NPOI.
+
 **Dec, 2016**
 
 a. Savorboard created the repo. At that moment, NPOI doesn't support .NET core yet. 
