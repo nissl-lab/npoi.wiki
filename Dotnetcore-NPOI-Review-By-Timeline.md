@@ -36,5 +36,5 @@ b. All code changes are from PR contributed by [gtbuchanan](https://github.com/g
 No updates from Dotnetcore.NPOI anymore.
 
 
-
+### Concolusion: Dotnetcore NPOI is migrated .NET core version  of NPOI 2.2.x. That's it. 
 
