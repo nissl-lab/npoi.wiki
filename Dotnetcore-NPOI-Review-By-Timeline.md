@@ -18,14 +18,13 @@ The description
 
 b. The text 'This NPOI use .net standard 2.0 version. NPOI is still under at https://github.com/tonyqus/npoi' is replaced with this project is migrated from Tony Qu's NPOI in Readme.md
 
-C. There two PRs contributed by [SayHelloBriggs](https://github.com/SayHelloBriggs) and [baiyunchen](https://github.com/baiyunchen)
+C. There are two PRs contributed by [SayHelloBriggs](https://github.com/SayHelloBriggs) and [baiyunchen](https://github.com/baiyunchen)
 
 **Oct, 2018**
 
 a. Dotnetcore.NPOI 1.2.2 preview is released on nuget. 
 
 c. All code changes are from PRs contributed by [gtbuchanan](https://github.com/gtbuchanan), [tincann](https://github.com/tincann), [jondavidford](https://github.com/jondavidford), [r0bnet](https://github.com/r0bnet)
-
 
 **Oct, 2019**
 
@@ -36,5 +35,7 @@ b. All code changes are from PR contributed by [gtbuchanan](https://github.com/g
 No updates from Dotnetcore.NPOI anymore.
 
 
-### Concolusion: Dotnetcore NPOI is migrated .NET core version  of NPOI 2.2.x. That's it. 
+### Concolusion
+
+Dotnetcore NPOI is migrated .NET core version  of NPOI 2.2.x. That's it. 
 
