@@ -1,4 +1,4 @@
-**Thank you for the contribution from https://github.com/dotnetcore/NPOI**
+**Thank you for the contribution from [rob](https://github.com/r0bnet)**
 
 Since NPOI uses System.Drawing.Common, you must install libgdiplus and libc6 on Linux system.
 
