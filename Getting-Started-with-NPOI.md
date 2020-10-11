@@ -44,6 +44,8 @@ OOXML | Examples about OpenXML file
 
 ## 3rd-party Extensions based on NPOI
 
+https://github.com/donnytian/Npoi.Mapper
+
 https://github.com/masonchu/NPOI.ExcelExtend
 
 https://github.com/nabehiro/TableIO
