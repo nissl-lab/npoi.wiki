@@ -14,7 +14,6 @@ b. Last valid commit (I mean code change) from yang-xiaodong [Commits history](h
 **Aug, 2018**
 
 a. Dotnetcore.NPOI 1.2.0 is released on nuget. Both .NET Framework 4.6.1 and .NET Standard 2.0 are supported according to the release notes
-The description 
 
 b. The text 'This NPOI use .net standard 2.0 version. NPOI is still under at https://github.com/tonyqus/npoi' is replaced with this project is migrated from Tony Qu's NPOI in Readme.md
 
