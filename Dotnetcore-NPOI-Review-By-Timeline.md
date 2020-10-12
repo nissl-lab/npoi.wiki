@@ -2,7 +2,7 @@ This review is totally based on [commit history](https://github.com/dotnetcore/N
 
 **Dec, 2016**
 
-a. yang-xiaodong (previous account name yuleyule66) created the repo. At that moment, NPOI doesn't support .NET core yet. 
+a. yang-xiaodong (previous account name yuleyule66) created the repo. 
 
 b. "This project is for NPOI Core. NPOI is still under at https://github.com/tonyqus/npoi" is shown on Readme.md
 
