@@ -36,5 +36,6 @@ No updates from Dotnetcore.NPOI anymore.
 
 ### Concolusion
 
-Dotnetcore NPOI is migrated .NET core version  of NPOI 2.2.x. That's it. 
+a. Dotnetcore NPOI is migrated .NET core version  of NPOI 2.2.x. 
+b. The major contribution from yang-xiaodong only happens in 2017. 
 
