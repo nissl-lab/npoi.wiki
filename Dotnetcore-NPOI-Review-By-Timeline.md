@@ -9,6 +9,7 @@ b. "This project is for NPOI Core. NPOI is still under at https://github.com/to
 **Aug, 2017**
 
 a. Dotnetcore.NPOI 1.0 is released on nuget. Only .NET Core supported is found in this release
+
 b. Last valid commit (I mean code change) from yang-xiaodong [Commits history](https://github.com/dotnetcore/NPOI/commits/master?after=b74fb26500c9ab6133189095917463cb9479878e+34&branch=master)
 
 **Aug, 2018**
