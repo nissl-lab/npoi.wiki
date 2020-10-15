@@ -18,7 +18,7 @@ scratchpad -> test/scratchpad
 
 File Comparsions
 ====
-1611 files and 54 folders in total. Report exported by WinMerge with expanding all the subfolders
+1577 files and 54 folders in total. Report exported by WinMerge with expanding all the subfolders
 
 |  Files Count | Comparison Result  |
 |  ----  | ----  |
@@ -26,6 +26,7 @@ File Comparsions
 | 130  | <5 changes |
 |  14 | 5-10 changes |
 |  13 | >10 changes |
+|  6 | only exists in dotnetcore/NPOI excludes csproj and unnecessary files |
 
 According to my code review, <5 changes are almost about formatting, comments and invalid code change, which can be ignored.
 
