@@ -5,7 +5,6 @@ Folder Mapping
 
 |  NPOI | Dotnetcore/NPOI  |
 |  ----  | ----  |
-| 1408  | Text files are identical |
 | main  |  src/NPOI | 
 | Ooxml |  src/NPOI.OOXML | 
 | Ooxml.openxml4net | src/openxml4Net | 
