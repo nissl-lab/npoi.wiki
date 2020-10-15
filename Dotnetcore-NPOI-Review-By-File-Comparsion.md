@@ -1,3 +1,5 @@
+This document is based on [NPOI 2.2.0 tag](https://github.com/tonyqus/npoi/releases/tag/2.2.0) and Dotnetcore/NPOI latest code
+
 Folder Mapping
 ===
 NPOI  ->  Dotnetcore/NPOI
