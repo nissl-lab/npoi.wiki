@@ -12,7 +12,7 @@ Folder Mapping
 | Testcases |  test | 
 | scratchpad |  test/scratchpad | 
 
-File Comparsions
+File Comparisons
 ====
 1565 files in total. Report exported by WinMerge with expanding all the subfolders
 
