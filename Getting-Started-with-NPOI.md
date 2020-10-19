@@ -1,4 +1,4 @@
-## Setup
+## Linux Setup
 
 https://github.com/tonyqus/npoi/wiki/How-to-use-NPOI-on-Linux
 
