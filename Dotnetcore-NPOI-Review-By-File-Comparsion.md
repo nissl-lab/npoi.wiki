@@ -28,4 +28,6 @@ According to my code review, <5 changes are almost about formatting, comments an
 
 Even if the changes are bigger than 5, some of the code are still directly copied from some late version of NPOI. 
 
-Conclusion: The valid changes from dotnetcore/NPOI are very rare. I don't think it will be more than 2000 lines of code.
+Conclusion
+====
+The valid changes from dotnetcore/NPOI are very rare. I don't think it will be more than 2000 lines of code.
