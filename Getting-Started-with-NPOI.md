@@ -33,6 +33,8 @@ OOXML | Examples about OpenXML file
 
 [NPOI 2.0 - Converting Excel XLS documents to HTML format](https://www.leniel.net/2014/04/npoi-2.0-converting-transforming-excel-xls-documents-to-html-format.html)
 
+[How to Add Image to Excel Files using NPOI](https://www.thecodebuzz.com/how-to-add-image-to-excel-files-using-npoi/)
+
 [NPOI with Excel Table and dynamic Chart](https://www.leniel.net/2009/10/npoi-with-excel-table-and-dynamic-chart.html)
 
 [.NET Core使用NPOI将Excel中的数据批量导入到MySQL](https://www.cnblogs.com/Can-daydayup/p/12593165.html)
