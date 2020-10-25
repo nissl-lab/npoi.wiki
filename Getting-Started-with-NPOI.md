@@ -21,6 +21,8 @@ OOXML | Examples about OpenXML file
 
 [Read and Write Excel file in .NET Core using NPOI](https://www.thecodebuzz.com/read-and-write-excel-file-in-net-core-using-npoi)
 
+[Different Ways to Access Excel 2003 Workbooks using C#](https://www.codeproject.com/Articles/322469/Different-Ways-to-Access-Excel-2003-Workbooks-usin)
+
 [Create a Table in DOCX - C#](https://products.fileformat.com/word-processing/net/npoi)
 
 [Export to Excel using NPOI - C# and WEB API](https://www.codeproject.com/Articles/1241654/Export-to-Excel-using-NPOI-Csharp-and-WEB-API)
