@@ -5,8 +5,8 @@
 * [How to setup NPOI on Linux](https://github.com/nissl-lab/npoi/wiki/How-to-use-NPOI-on-Linux)
 
 ### History
-* [History of NPOI Releases](https://github.com/nissl-lab/npoi/wiki/History-of-NPOI-Releases)
-* [History of Version Control](https://github.com/nissl-lab/npoi/wiki/Source-Verison-Control-History-of-NPOI)
+* [NPOI Releases](https://github.com/nissl-lab/npoi/wiki/History-of-NPOI-Releases)
+* [Used Version Control Tool](https://github.com/nissl-lab/npoi/wiki/Source-Verison-Control-History-of-NPOI)
 
 ### Dotnetcore/NPOI Review
 
