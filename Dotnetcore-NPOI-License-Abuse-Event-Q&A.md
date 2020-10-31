@@ -16,4 +16,4 @@
 
 **Q: Why NCC team is cyber-bullying Tony Qu a lot in the past 3 weeks?**
 
-**Q: Why does OSChina report this event? It looks they are on NCC side.
+**Q: Why does OSChina report this event? It looks they are on NCC side.**
