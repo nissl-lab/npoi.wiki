@@ -10,5 +10,5 @@
 **Q: Why NPOI team doesn't explain in demostic social network**
 
 
-**Q: Do you think it's too aggressive to involve Microsoft Nuget team and Github team?
+**Q: Do you think it's too aggressive to involve Microsoft Nuget team and Github team?**
 
