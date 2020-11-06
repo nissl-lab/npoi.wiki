@@ -32,13 +32,17 @@ ln -s /usr/local/lib/libgdiplus.so gdiplus.dll
 
 base sdk-alpine/aspnetcore-runtime-alpine images
 
-`RUN echo "http://dl-cdn.alpinelinux.org/alpine/edge/testing" >> /etc/apk/repositories`
-`RUN apk --update add libgdiplus`
+```
+RUN echo "http://dl-cdn.alpinelinux.org/alpine/edge/testing" >> /etc/apk/repositories
+RUN apk --update add libgdiplus
+```
 
 ### Docker image - Debian
 
+```
 FROM microsoft/dotnet:2.1-aspnetcore-runtime
 RUN apt-get update && apt-get install -y libgdiplus libc6-dev && ln -s /usr/lib/libgdiplus.so /usr/lib/gdiplus.dll
+```
 
 
 [![Analytics](https://ga-beacon.appspot.com/UA-39118634-1/how_to_use_NPOI_on_Linux)](https://github.com/tonyqus/npoi)
