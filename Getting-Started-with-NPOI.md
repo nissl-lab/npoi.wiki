@@ -6,7 +6,7 @@ https://github.com/nissl-lab/npoi/wiki/How-to-use-NPOI-on-Linux
 
 We have huge examples for you to learn how to use NPOI.
 
-Please check https://github.com/nissl-lab/npoi/tree/master/examples.
+Please check https://github.com/nissl-lab/npoi-examples
 
 Folder Name | Example Description
 ------------| -------------
