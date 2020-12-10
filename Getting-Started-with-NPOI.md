@@ -1,21 +1,12 @@
-## Linux Setup
-
-https://github.com/nissl-lab/npoi/wiki/How-to-use-NPOI-on-Linux
-
 ## Examples
 
 We have huge examples for you to learn how to use NPOI.
 
-Please check https://github.com/nissl-lab/npoi-examples
+Please click [here](https://github.com/nissl-lab/npoi-examples) for more examples
 
-Folder Name | Example Description
-------------| -------------
-HSSF | Examples about Excel 97-2003 formats (*.xls)
-XSSF | Examples about Excel 2007+ formats (*.xlsx)
-XWPF | Examples about Word 2007+ formats (*.docx)
-POIFS | Examples about OLE2 Document/ActiveX document 
-OOXML | Examples about OpenXML file
+## Linux Setup
 
+https://github.com/nissl-lab/npoi/wiki/How-to-use-NPOI-on-Linux
 
 ## 3rd-party Tutorials/Blogs
 
