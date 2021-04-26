@@ -1,6 +1,6 @@
 [NPOI Contributors](https://github.com/nissl-lab/npoi/wiki/NPOI-Contributors)
 
-### Totorials
+### Tutorials
 * [Get Started with NPOI](https://github.com/nissl-lab/npoi/wiki/Getting-Started-with-NPOI)
 * [How to setup NPOI on Linux](https://github.com/nissl-lab/npoi/wiki/How-to-use-NPOI-on-Linux)
 
