@@ -4,7 +4,7 @@
 
 A. DotNetCore.NPOI的原始代码来源Joshcomley的NPOI.Core项目
 
-DotNetCore.NPOI最初fork的不是tonyqus/npoi而是https://github.com/joshcomley/Npoi.Core，所以可能我之前错怪他了，他确实没有故意删git history，但是他占有了joshcomley老兄的成果，还吹是自己做的.net core迁移。不信你们可以看看commits里yang-xiaodong实际的代码贡献量。
+DotNetCore.NPOI最初fork的不是tonyqus/npoi而是https://github.com/joshcomley/Npoi.Core ，所以可能我之前错怪他了，他确实没有故意删git history，但是他占有了joshcomley老兄的成果，还吹是自己做的.net core迁移。不信你们可以看看commits里yang-xiaodong实际的代码贡献量。
 
 不要问为什么我会知道这些，我都说了git history是要看的，自己好好再去看看dotnetcore.npoi的commits，不要整天乱喷，特别是其他go，javaer的网红们，吃瓜还是要讲武德的，技术圈不是娱乐圈，不能只看脸，还是要看代码的！还是要看代码的！还是要看代码的！
 
