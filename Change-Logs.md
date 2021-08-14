@@ -43,6 +43,30 @@
 * #377 AutoSizeColumnTracker to Lazy, fix build errors 
 * #339 improve performance of CreateRow for bigger excel sheets
 
+## 2.5.1 (Apr. 2020)
+- #302 Deleted text is stilll extracted from Word document
+- #283 XWPFTableCell.GetParagraphArray(0) always return null
+- #256 ISheet.CopyRow() throws NullReferenceException
+- #187 customHeight attribute of row for SXSSFWorkbook wrong
+- #225 Infinite Loop in Substitute.ReplaceAllOccurrences on empty searchStr
+- #199 SXSSFCell: numeric value is serialized with CurrentCulture rules
+- #141 XSSFFont.FontHeight setting bug
+- #165 Excel warns if we use a font without setting its size
+- #203 Add XWPFRun.AddSvg
+- #200 Optimizations and bugfixes of SXSSF logic
+- #198 Add XWPFStyles.GetStyleWithName(string styleName)
+- #325 Fix XSSFDataValidationHelper.CreateValidation to use all CellRangeAddresses.
+
+## 2.4.1 (Dec, 2018)
+### New features
+* Add Excel function support for AVERAGEIF and AVERAGEIFS
+* CopySheet support in XSSFSheet
+* Implemented OMath formula edit/creation in XWPF
+
+### BUG Fixes
+* Fix SharpZipLib 0.86 dependency issue in .NET Framework 4 and .NET 4.5
+* Fix FontHeight property issue in XSSF and HSSF
+
 ## 2.4.0 (Oct, 2018)
 ### New features
 * .NET Standard 2.0 support
