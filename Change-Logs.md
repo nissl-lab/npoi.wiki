@@ -1,3 +1,48 @@
+## 2.5.4 (July, 2021)
+#589 fileRecoveryPr should not appear after extLst
+#563 Word tables change height row of the template
+#183 picture tag in content control is written without a namespase in output word document
+#582 Table of Contents - Completion
+#180 CT_Text.Write throws null exception
+#554 ReplaceText may throw null exception
+#504 Docx File corruption due to the image wrapping
+#402 broken xlsx using conditional formatting..
+#558 NPOI.SS.UserModel.RangeType missing namespace
+#520 Locale on conditionalcolor scale
+#470 ColumnIndex negative if culture is tr-TR
+#186 NPOI removes background color from conditional formattings
+#315 Can't open default Word template docx file
+#597 Relax version bounds for NPOI's dependency on SharpZipLib
+#489 make GetCTWorksheet method public
+
+## 2.5.3 (Apr ,2021)
+#473 Exception System.ArgumentNullException thrown in .NET standard 2.1
+#457 make XWPFTable.GetCTTbl public
+#464 Missing 'Spacing after' property when 'Line spacing' property settled
+#408 Wrong calculation of IFERROR and Match function
+#436 Empty cells are skipped while using SXSSF objects
+#404 Bug Fix: Paragraph ReplaceText/SearchText In Several Runs
+#435 SXSSFWorkbook possible performance overhead
+#450 fix XSSFSheet.RemoveRow bug
+
+## 2.5.2 (Nov ,2020)
+#448 Add ifs, maxifs, minifs functions to analysis tool pack
+#410  fix Match function for compatible
+#423 AddPicture doesn't work, corrupts DOCX file
+#397 LocalUtil.GetUserTimeZone NullReferenceException
+#167 Unable to add image to a word document header or footer using XWPF
+#346 NullReferenceException when copying sheet in some Excel files
+#413 fix: Rich strings hash for texts with the color set as RGB
+#444 Update RANDBETWEEN
+#158 NPOI Excel Merging Causing “Repaired Records”
+#345 Excel unreadable content error after editing existing file 
+#358 Remove static locale state
+#367 fix incorrect footnote handling
+#372 NPOI requires GDI+ dependency even on sheet creation without using column auto-sizing 
+#281 InvalidOperationException on XSSFSheet.GetColumnStyle 
+#377 AutoSizeColumnTracker to Lazy, fix build errors 
+#339 improve performance of CreateRow for bigger excel sheets
+
 ## 2.4.0 (Oct, 2018)
 ### New features
 .NET Standard 2.0 support
@@ -17,17 +62,17 @@ Fix Word processing fields issue in XWPF
 Fix a bug of 'adding picture to word' failed
 
 ## 2.3.0 (Mar, 2017)
-New Features
+### New Features
 - implement XSSF Streaming
 
-BUG Fixes
+### BUG Fixes
 - Fix GZIPSheetDataWriter
 - Hold file handler when OOXML zip package is closed
 - Fix test cases
 
 
 ## 2.2.1 (May,2016)
-Bug Fixes
+### Bug Fixes
 - Fix a lot of serialization issue of ooxml issue
 - Fix phonetic guides tag reading/writing issue
 - Fix XWPFRun SetText exception issue
@@ -44,7 +89,7 @@ Bug Fixes
 - Don't close zip stream when zipoutputstream finish writing
 
 ## 2.2.0 (Aug, 2015)
-New Feature
+### New Feature
 1. Implement FIXED, PROPER, DMIN and DGET functions
 2. XSSF support for evaluating formula references to other Workbooks
 3. Read text from SDTs at the table cell level, including (sometimes) Cover Page, Table of Contents and Bibliography
@@ -55,7 +100,7 @@ New Feature
 8. Add NPOIFS in-place write support, including updating the contents of existing entries
 9. Support loading .xlsx files with no Styles Table
 
-## POI Bug fixes
+### POI Bug fixes
 57880 - Handle >32,767 cell styles and formats in XSSF (file format limit is 64,000)
 57826 - If a XSSF shape has a buFont but no bullet character, mirror Excel and treat as un-bulleted
 56017 - Fix shifting comments with shifted rows
