@@ -34,7 +34,8 @@ B. Surging项目的遭遇
 
 所以你们可以去看作者范亮在2019年发的暂停维护声明，其中从头到尾没有感谢NCC，为什么？这似乎和NCC官方说的Surging和平退出相矛盾哦。说的通俗点，就是一个本来是爱好的开源项目，加入NCC之后，被逼着赶进度，很多本来可以拒绝的需求也被强制要求完成，开源项目的原则本来就是爱用不用，你去理哪些无理用户干嘛？最后就变成了这样子。换句话说，NCC间接导致了这个项目的死亡。
 
-[暂停研发surging，是否继续维护 - fanly11 - 博客园](​https://www.cnblogs.com/fanliang11/p/11367347.html)
+暂停研发surging，是否继续维护 - fanly11 - 博客园
+https://www.cnblogs.com/fanliang11/p/11367347.html
 
 我还特地去surging的commit history里面找ncc其他成员的所谓贡献，猜猜我找到了啥
 
@@ -44,9 +45,11 @@ C. SqlSugar项目遭到FreeSql作者的频繁诽谤
 
 其实一直没搞懂现在国内开源项目作者的自我感觉怎么都这么好，都活这么大岁数了，难道不知道天外有天，人外有人的道理吗？FreeSql截止到2021年7月25号nuget也就40w不到的下载量，日均400下载量，这都3年的项目了，这点量你就得瑟了？人家SqlSugar作者自己开公司的，当然比你忙，人家做开源就是图个开心，也许有名气，但没有你这么功利。你倒好，一个打工的，拿着每月固定工资，整天搞人家，就是太闲没事做，话说这事你老板知道吗？
 
-[手把手撸套框架-放弃SqlSugar转用FreeSql-Near_wen-博客园](​https://www.cnblogs.com/demon28/p/13335601.html)
+手把手撸套框架-放弃SqlSugar转用FreeSql-Near_wen-博客园
+​https://www.cnblogs.com/demon28/p/13335601.html
 
-[2020年.NET ORM 完整比较、助力选择](​https://www.cnblogs.com/kellynic/p/13664720.html)
+2020年.NET ORM 完整比较、助力选择 ​
+https://www.cnblogs.com/kellynic/p/13664720.html
 
 ![image](https://user-images.githubusercontent.com/772561/131237711-b7f44342-af0c-4252-898c-15c8c2264487.png)
 
@@ -58,7 +61,8 @@ D. Furion作者被FreeSql作者网络霸凌
 
 FreeSql也就是嘴炮厉害，整天说别人怎么样怎么样，自己什么德行也不照照镜子。这年头社区里PK技术都不用看代码的吗？整天就是骂人，拼人品，搞笑吗？！
 
-[记：那一个臭不要脸的程序员 - nicye - 博客园](https://​www.cnblogs.com/kellynic/p/13676610.html)
+记：那一个臭不要脸的程序员 - nicye - 博客园
+https://​www.cnblogs.com/kellynic/p/13676610.html
 
 最后Furion作者看不下去直接把FreeSql作者给告了，据说最后是FreeSql缺席审判，法庭判Furion作者胜诉，所以最近半年你们有没有发现FreeSql作者消停点了。
 
@@ -66,9 +70,13 @@ E. 网络霸凌 NPOI作者，各种歪曲事实
 
 在dotnetcore/npoi archive之前改了Readme.md，以各种恶心的语言和不正确的信息引导舆论，目的还是一个：既然我NCC不能用NPOI了，我就毁掉它。
 但半年过去了，NPOI nuget下载量并没有受任何影响，反而在不断增加，这说明了什么？你们不是号称NCC国内影响力很牛逼吗？好像并没有吹的这么厉害，呵呵。
-刘怡是NCC的重要组织者之一。
+
+1. 刘怡是NCC的重要组织者之一。
+
 刘怡是个社区大流氓，是他一手策划了各种黑我的事情，就连dotnetcore/npoi/readme.md也是他merge进master的。他还造谣我黑azure和AWS，你还真的搞错了，我只是阿里黑，外资云我一直支持的。Azure CN账号注册的bug还是我催着中国区改的，不信你可以去问微软中国的人。
-杨舜杰只是表面的君子，其实是个小人
+
+2. 杨舜杰只是表面的君子，其实是个小人。
+
 此人网名叫 James Yeung，是ant design blazor作者，目前在上海某.net厂上班（很遗憾，他自己的厂也不用ant design blazor，专挑社区小白鼠）。去年还在社区群里、朋友圈故意去PUA我的前同事们，搞事情，这种没有底线的事情也只有James做得出来。
 
 ![image](https://user-images.githubusercontent.com/772561/131237716-3ac6cc42-4b7c-470d-b6e0-ec4b4799b8f8.png)
