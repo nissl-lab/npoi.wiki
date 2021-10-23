@@ -20,6 +20,7 @@ NPOI Streaming-pr from SayHelloBriggs
 https://github.com/dotnetcore/NPOI/pull/46
 
 这个代码和NPOI的一摸一样，痕迹很严重，我不相信在没有工具软件的帮助下，两个.net开发从java迁移到.net的代码会是一模一样的，你们可以去拉NPOI Tag 2.2.1，用winmerge比一下就知道了。
+
 HWPF PR from RockNHawk
 |https://github.com/dotnetcore/NPOI/pull/91
 
