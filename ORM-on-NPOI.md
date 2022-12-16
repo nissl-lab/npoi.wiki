@@ -3,4 +3,4 @@ There are several options for you to map your objects to Excel
 - [ExcelMapper](https://github.com/mganss/ExcelMapper) created by [mganss](https://github.com/mganss)
 
 And to map objects to tables in Word
-- [XWPFMapper](https://github.com/Zt-freak/NPOI.XWPFMapper) created by [Ztfreak/Apodemus](https://github.com/Zt-freak)
+- [WordTemplateMapper](https://github.com/Zt-freak/NPOI.WordTemplateMapper) created by [Ztfreak/Apodemus](https://github.com/Zt-freak)
