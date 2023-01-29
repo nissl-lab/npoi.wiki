@@ -1,3 +1,8 @@
+### Since NPOI 2.6.0, System.Drawing.Common is not used anymore. You don't need to setup anything on Linux.
+
+***
+
+
 **Thank you for the contribution from [rob](https://github.com/r0bnet)**
 
 Since NPOI uses System.Drawing.Common, you must install libgdiplus and libc6 on Linux system.
