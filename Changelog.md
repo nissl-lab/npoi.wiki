@@ -1,3 +1,20 @@
+## 2.5.6 (Apr, 2022)
+* #741 Update needed of SharpLibZip to 1.3.3
+* #798 public XSSFColor(System.Drawing.Color clr) will create color with Alpha of zero 
+* #620 NPOI is getting slower while adding many pictures on .NET Core
+* #700 make ObjectExtensions internal or define it in a custom namespace
+* #723 GetColumnWidth: no need to explore the whole sheet
+* #745 Added parsing word table properties Caption and Description
+* #687 Fix the order of children of the AutoFilter xml element 
+* #697 DataConsolidateFunction mapping to wrong ST_DataConsolidateFunction
+* #714 Adding CloneStyleFrom to avoid losing custom style properties 
+* #711 BorderDiagonal not working in v2.5.5
+* #715 CopySheet throws NullReferenceException
+* #746 Excel file with figures crushes after npoi 2.5.5
+* #769 NPOI - Missing shape in word
+* #619 Truncate sheet names on XSSFWorkbook.GetSheet 
+* #724 NPOI Save Combined picture Excel（xlsx 2007），Excel need repair
+
 ## 2.5.5 (Oct, 2021)
 * #617 Unreadable content detected for xlsx if it contains additional TextBox
 * #555 BinaryFormatter issue in net5.0
