@@ -1,3 +1,65 @@
+## 2.6.0 (Nov, 2022)
+**New Features**
+* IWorkbook and XWPFDocument implements IDisposable
+* #839 Add DateOnly support
+* optimize memory consumption by using RecyclableMemoryStream 
+* #753 implement XSSFTableColumn and XSSFTableStyle
+* #811 XLOOKUP and XMATCH functions support
+* #783 Pivot table openxml implementation
+* #656 System.Drawing.Common is deprecated on non-Windows platforms
+* #894 Get rid of drawing common
+* #883 Enable xlsx decryption
+* #907 Implement AutoSizeRow method
+* new leaveOpen parameter for IWorkbook.Write 
+
+**Bug Fixes**
+* #547 SXSSFSheet AutoSizeColumn only considering last lines, missing call in SXSSFRow
+* #288 Border style unintentionally shared between CellStyle instances
+* #739 CT_WebPublishing.Parse fails to parse targetScreenSize attribute 
+* #598 Making a deep copy of a table row in Word
+* #585 Do not close MemoryStream in IWorkbook.Write(Stream)
+* Avoid unnecessary memory consumption in clonesheet and copysheet.
+* #726 Unable to Open Excel XLS with hyperlink cells 
+* #445 Duplicate Keys Item when use SXSSF
+* #587 Sheet.CopyRowTo mess the style of the sheet
+* #731 Wrong style.xml
+* #695 Tint value is not read correctly
+* #864 Hyperlink on picture using CT_Hyperlink not working properly
+* #829 Excel 2007 Shared formula Error after setting cell formula to null
+* #851 Invalid hyperlink throws exception - Invalid URI: The hostname could not be parsed
+* #855 XWPFDocument clone table row error
+* #892 Incorrect array bounds check in NPOI.XSSF.Model.StylesTable.GetCellStyleXfAt
+* #877 Fix ShiftRows destroys merged cell issue
+* #911 Word: Order of SdtBlock elements is not correct 
+* #909 XWPFDocument : line breaks converted to page breaks
+* #898 Remove limit of 3 conditional formatting rules
+* #903 Instead of throwing exception just get first available font
+* #867 Pivot tables serialization fixes
+
+**POI Bugs Fixes**
+
+- [Github 107](https://github.com/apache/poi/pull/107) Add AREAS function
+- [POI 61063](https://bz.apache.org/bugzilla/show_bug.cgi?id=61063) Use of arrays of values leads to non empty stack
+- [POI 63984](https://bz.apache.org/bugzilla/show_bug.cgi?id=63984) AND / OR should treat missing parameters as FALSE
+- [POI 62254](https://bz.apache.org/bugzilla/show_bug.cgi?id=62254) OFFSET function fails when 2nd or 3rd arguments are missing
+- [POI 63819](https://bz.apache.org/bugzilla/show_bug.cgi?id=63819) Spreadsheet DATEVALUE function missing
+- [POI 62857](https://bz.apache.org/bugzilla/show_bug.cgi?id=62857) DOLLAR function not implemented entirely
+- [POI 65606](https://bz.apache.org/bugzilla/show_bug.cgi?id=65606) Bug in evaluating WEEKNUM
+- [POI 65846](https://bz.apache.org/bugzilla/show_bug.cgi?id=65846) Add support for NUMBERVALUE function
+- [POI 65879](https://bz.apache.org/bugzilla/show_bug.cgi?id=65879) Add support for WORKDAY.INTL functions
+- [POI 65871](https://bz.apache.org/bugzilla/show_bug.cgi?id=65871) Add support for DOLLARDE and DOLLARFR functions
+- [POI 65870](https://bz.apache.org/bugzilla/show_bug.cgi?id=65870) Add support for BESSELJ function
+- [POI 49202](https://bz.apache.org/bugzilla/show_bug.cgi?id=49202) add support for the function 'PERCENTRANK'
+- [POI 64258](https://bz.apache.org/bugzilla/show_bug.cgi?id=64258) Provide implementation for TDIST function
+- [POI 65850](https://bz.apache.org/bugzilla/show_bug.cgi?id=65850) Add support for Normal Distribution functions
+- [POI 60029](https://bz.apache.org/bugzilla/show_bug.cgi?id=60029) Fix problem with Days360 method for the month of february
+- [POI 64238](https://bz.apache.org/bugzilla/show_bug.cgi?id=64238) Make LOOKUP functions deal with empty last arg correctly
+- [POI 64393](https://bz.apache.org/bugzilla/show_bug.cgi?id=64393) Handle MissingArgEval in relational operators
+- [63013](https://bz.apache.org/bugzilla/show_bug.cgi?id=63013) add XWPFRun setLang method
+- [github-114](https://github.com/apache/poi/pull/114) Better support for Footnotes and Endnotes
+- [POI 49202](https://bz.apache.org/bugzilla/show_bug.cgi?id=49202) add support for the function 'PERCENTRANK'
+- [POI Github 69](https://github.com/apache/poi/pull/69) Numeric Array Formula and Matrix Function Patch
+
 ## 2.5.6 (Apr, 2022)
 * #741 Update needed of SharpLibZip to 1.3.3
 * #798 public XSSFColor(System.Drawing.Color clr) will create color with Alpha of zero 
