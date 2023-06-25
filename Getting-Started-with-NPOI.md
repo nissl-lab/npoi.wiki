@@ -18,8 +18,6 @@ https://github.com/nissl-lab/npoi/wiki/How-to-use-NPOI-on-Linux
 
 [Export to Excel using NPOI - C# and WEB API](https://www.codeproject.com/Articles/1241654/Export-to-Excel-using-NPOI-Csharp-and-WEB-API)
 
-[Build beautiful XLS documents in .NET with NPOI](http://www.zachhunter.com/2010/05/getting-started-with-npoi/)
-
 [How to read Excel 2007 documents using NPOI](https://www.kunal-chowdhury.com/2017/07/npoi-excel-2007.html)
 
 [How To Create Excel Spreadsheets Using NPOI](https://steemit.com/utopian-io/@haig/how-to-create-excel-spreadsheets-using-npoi)
