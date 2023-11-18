@@ -610,7 +610,7 @@ In this release, we fixed most of the bugs found in POI 3.6 and POI 3.7.
 * 46368 - Fix HSSFRichTextRun and strings longer than 32768 characters(POI-DEVELOPERS)
 * 48292 - Support of array formulas
 * 49820 - ParagraphProperties.getLvl() returns 0 for both Level 1 and Body text
-*       - fixed HSSFWorkbook.createCellStyle to throw exception if the maximum number of cell styles was exceeded(poi-developers)
+* xxxxx - fixed HSSFWorkbook.createCellStyle to throw exception if the maximum number of cell styles was exceeded(poi-developers)
 * 47405 - Improved performance of RowRecordsAggregate.getStartRowNumberForBlock / getEndRowNumberForBlock(poi-developers)
 * 46250 - Workbook cloneSheet() - clone images
 * 48026 - duplicate footer and header
