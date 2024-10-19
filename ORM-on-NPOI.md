@@ -1,6 +1,6 @@
 There are several options for you to map your objects to Excel 
-- [NPOI.Mapper](https://github.com/donnytian/Npoi.Mapper) created by [donnytian](https://github.com/donnytian)
-- [ExcelMapper](https://github.com/mganss/ExcelMapper) created by [mganss](https://github.com/mganss)
+- [NPOI.Mapper](https://github.com/donnytian/Npoi.Mapper) created by [donnytian](https://github.com/donnytian) [![NuGet Version](https://img.shields.io/nuget/v/NPOI.Mapper.svg?style=flat)](https://www.nuget.org/packages/NPOI.Mapper/) [![NuGet](https://img.shields.io/nuget/dt/NPOI.Mapper)](https://www.nuget.org/packages/NPOI.Mapper) <img alt="Stars" src="https://img.shields.io/github/stars/donnytian/Npoi.Mapper?style=flat-square&labelColor=343b41"/> [![last commit](https://img.shields.io/github/last-commit/donnytian/Npoi.Mapper/master)](https://github.com/donnytian/Npoi.Mapper)
+- [ExcelMapper](https://github.com/mganss/ExcelMapper) created by [mganss](https://github.com/mganss) [![NuGet Version](https://img.shields.io/nuget/v/ExcelMapper.svg?style=flat)](https://www.nuget.org/packages/ExcelMapper/) [![NuGet](https://img.shields.io/nuget/dt/ExcelMapper)](https://www.nuget.org/packages/ExcelMapper) <img alt="Stars" src="https://img.shields.io/github/stars/mganss/ExcelMapper?style=flat-square&labelColor=343b41"/> [![last commit](https://img.shields.io/github/last-commit/mganss/ExcelMapper/master)](https://github.com/mganss/ExcelMapper)
 - [AwesomeExcel](https://github.com/awesome-excel/awesome-excel) created by [manuel-de-gregori](https://github.com/manuel-de-gregori)
 
 And to map objects to tables in Word
