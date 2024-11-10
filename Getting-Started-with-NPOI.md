@@ -9,6 +9,7 @@ Please click [here](https://github.com/nissl-lab/npoi-examples) for more example
 https://github.com/nissl-lab/npoi/wiki/How-to-use-NPOI-on-Linux
 
 ## 3rd-party Tutorials/Blogs
+[Generate Excel With (NPOI) in C#](https://dev.to/mtmb/generate-excel-with-npoi-in-c-904)
 
 [Read and Write Excel file in .NET Core using NPOI](https://www.thecodebuzz.com/read-and-write-excel-file-in-net-core-using-npoi)
 
@@ -34,11 +35,4 @@ https://github.com/nissl-lab/npoi/wiki/How-to-use-NPOI-on-Linux
 
 [NPOI Usage Collection (in Japanese)](https://qiita.com/hukatama024e/items/37427f2578a8987645dd)
 
-
-## 3rd-party Extensions based on NPOI
-
-https://github.com/donnytian/Npoi.Mapper
-
-https://github.com/mganss/ExcelMapper
-
-https://github.com/hanzhaoxin/ExcelReport
+<a href="https://info.flagcounter.com/nvXh"><img src="https://s11.flagcounter.com/count2/nvXh/bg_FFFFFF/txt_000000/border_CCCCCC/columns_3/maxflags_20/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
