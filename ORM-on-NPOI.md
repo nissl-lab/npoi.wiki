@@ -5,3 +5,7 @@ There are several options for you to map your objects to Excel
 
 And to map objects to tables in Word
 - [WordTemplateMapper](https://github.com/Zt-freak/NPOI.WordTemplateMapper) created by [Ztfreak/Apodemus](https://github.com/Zt-freak)
+
+Extensions
+- [NPOI.Extensions.Web](https://github.com/nissl-lab/NPOI.Extensions.Web) created by [tonyqus](https://github.com/tonyqus/)
+- [FluentExcel](https://github.com/arch/FluentExcel) created by [rigofunc](https://github.com/rigofunc) [![NuGet Version](https://img.shields.io/nuget/v/FluentExcel.svg?style=flat)](https://www.nuget.org/packages/FluentExcel/) [![NuGet](https://img.shields.io/nuget/dt/FluentExcel)](https://www.nuget.org/packages/FluentExcel) <img alt="Stars" src="https://img.shields.io/github/stars/arch/FluentExcel?style=flat-square&labelColor=343b41"/> [![last commit](https://img.shields.io/github/last-commit/arch/FluentExcel/develop)](https://github.com/arch/FluentExcel)
