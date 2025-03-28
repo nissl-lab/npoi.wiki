@@ -2,7 +2,7 @@
 
 We have huge examples for you to learn how to use NPOI.
 
-Please click [here](https://github.com/nissl-lab/npoi-examples) for more examples
+Please click [here](https://github.com/nissl-lab/npoi-tutorial) for more examples
 
 ## Linux Setup
 
