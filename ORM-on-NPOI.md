@@ -4,7 +4,7 @@ There are several options for you to map your objects to Excel
 - [AwesomeExcel](https://github.com/awesome-excel/awesome-excel) created by [manuel-de-gregori](https://github.com/manuel-de-gregori) <img alt="Stars" src="https://img.shields.io/github/stars/awesome-excel/awesome-excel?style=flat-square&labelColor=343b41"/>
 
 And to map objects to tables in Word
-- [WordTemplateMapper](https://github.com/Zt-freak/NPOI.WordTemplateMapper) created by [Ztfreak/Apodemus](https://github.com/Zt-freak)
+- [WordTemplateMapper](https://github.com/Zt-freak/NPOI.WordTemplateMapper) created by [Ztfreak/Apodemus](https://github.com/Zt-freak) <img alt="Stars" src="https://img.shields.io/github/stars/Zt-freak/NPOI.WordTemplateMapper?style=flat-square&labelColor=343b41"/>
 
 Extensions
 - [NPOI.Extensions.Web](https://github.com/nissl-lab/NPOI.Extensions.Web) created by [tonyqus](https://github.com/tonyqus/)
