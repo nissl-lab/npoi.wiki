@@ -8,7 +8,8 @@ Please click [here](https://github.com/nissl-lab/npoi-tutorial) for NPOI tutoria
 
 | | HSSFWorkbook | XSSFWorkbook | SXSSFWorkbook |
 | -- | -- | -- |-- |
-| File Format | .xls (BIFF8 binary, Excel 97-2003) | .xlsx (OpenXML, Excel 2007+) | .xlsx (OpenXML, Excel 2007+) |
+| File Format | .xls (Excel 97-2003) | .xlsx (Excel 2007+) | .xlsx (Excel 2007+) |
+| Format Type | BIFF8 binary | OpenXML | OpenXML |
 | Max Rows per Sheet | 65,536 | 1,048,576 | 1,048,576 |
 | Max Columns per Sheet | 256 | 16,384 | 16,384 |
 | Streaming Workbook | No | No | Yes |
