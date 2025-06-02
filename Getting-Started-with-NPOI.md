@@ -2,7 +2,17 @@
 
 We have huge examples for you to learn how to use NPOI.
 
-Please click [here](https://github.com/nissl-lab/npoi-tutorial) for more examples
+Please click [here](https://github.com/nissl-lab/npoi-tutorial) for NPOI tutorials
+
+### General Comparison
+
+| | HSSFWorkbook | XSSFWorkbook | SXSSFWorkbook |
+| -- | -- | -- |-- |
+| File Format | .xls (BIFF8 binary, Excel 97-2003) | .xlsx (OpenXML, Excel 2007+) | .xlsx (OpenXML, Excel 2007+) |
+| Max Rows per Sheet | 65,536 | 1,048,576 | 1,048,576 |
+| Max Columns per Sheet | 256 | 16,384 | 16,384 |
+| Streaming Workbook | No | No | Yes |
+| Memory Usage | High | High | Low |
 
 ## Linux Setup
 
