@@ -1,8 +1,8 @@
 ## Organization - <20 staff
 
-https://github.com/SelectViewData
+https://selectviewdata.com/
 
-https://github.com/Homie-AG
+https://homie.io/
 
 ## Organization - >100 staff
 
